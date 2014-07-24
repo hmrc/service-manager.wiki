@@ -1,5 +1,3 @@
-# Installing 
-
 #### Pip
 Install [pip](https://pypi.python.org/pypi/pip)
 
