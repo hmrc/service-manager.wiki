@@ -1,10 +1,9 @@
-Installing# 
+# Installing 
 
-### Pip
+#### Pip
 Install [pip](https://pypi.python.org/pypi/pip)
 
 #### Install Service Manager
-
 ```
 pip install servicemanager
 ```
