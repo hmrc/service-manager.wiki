@@ -1,8 +1,11 @@
 first make sure you have virtualenv installed
 `pip install virtualenv`
 
+Delete existing virtual env
+`rm -rf service-manager/venv`
+
 start your virtual env
-`. ~/venv/bin/activate`
+`. service-manager/venv/bin/activate`
 
 increment the build number in setup.py
 
