@@ -6,6 +6,9 @@ Go into root directory of service manager
 Delete existing virtual env
 `rm -rf venv`
 
+Create your virtual env
+`virtualenv venv`
+
 start your virtual env
 `. venv/bin/activate`
 
