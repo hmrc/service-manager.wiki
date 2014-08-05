@@ -12,6 +12,8 @@ Create your virtual env
 start your virtual env
 `. venv/bin/activate`
 
+note: to test your install locally do `python setup.py install`
+
 increment the build number in setup.py
 
 go to the sm repo root folder
