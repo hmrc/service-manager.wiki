@@ -3,14 +3,10 @@ first make sure you have virtualenv installed
 
 Go into root directory of service manager
 
-Delete existing virtual env
-`rm -rf venv`
-
-Create your virtual env
-`virtualenv venv`
-
-start your virtual env
-`. venv/bin/activate`
+The following will, in order, delete existing virtual env, create a new virtual env and start your venv
+`rm -rf venv
+virtualenv venv
+. venv/bin/activate`
 
 note: to test your install locally do `python setup.py install`
 
