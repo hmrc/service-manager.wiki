@@ -162,14 +162,34 @@ So your now using sm but your services.config is huge and full of duplicated con
 
 ### Common commands
 
+**Find out all the commands available**
+sm -h
 
+**See status of running applications**
+sm -s
+
+for example will print out something like
+```
+Running:
++------------------+-------+-------+-------------+--------+------+---------+----------+----------+-------------+
+| name             |  ppid |   pid |      uptime |    mem | port | test id | run from | features | healthcheck |
++------------------+-------+-------+-------------+--------+------+---------+----------+----------+-------------+
+| TRAVEL_FRONTEND  |     1 | 26008 | 01-04:15:14 |   1368 | 9032 |         |          |          |        PASS |
+| TRAVEL_MS        | 66928 | 66929 |    06:45:46 |   1352 | 9032 |         |          |          |        BOOT |
+| PAYMENT_MS       |     1 | 25785 | 01-04:16:25 | 104660 | 8500 |         | SNAPSHOT |          |        PASS |
+| CITIZEN_FRONTEND |     1 | 27142 | 01-04:13:13 |  72508 | 9029 |         | SOURCE   |          |        PASS |
+| MONGO            |     1 | 25871 | 01-04:15:41 |  75640 | 8123 |         |          |          |        PASS |
+| RABBITMQ         |   167 |   235 | 01-11:20:21 |  14208 |      |         |          |          |        NONE |
++------------------+-------+-------+-------------+--------+------+---------+----------+----------+-------------+
+```
 
 **I want to fire up a service manually:**
+You can contextually show how sm would start an app by doing: 
+`sm --showcmdfor [SERVICE_NAME OR PROFILE_NAME](s) (other params)`
+i.e.
+`sm --showcmdfor TRAVEL_ALL -f` would print out the start command for each service in the profile when starting from binary
 
-there is a contextual way to show how sm starts apps 
-sm --showcmdfor SERVICE/PROFILE(s) (-f)
-
-There is more???
+### There is more???
 
 Yes, sm also has a built in capability to help run integration tests. simply run smserver from the command line and it will open up a rest api on your machine...
 This then allows your tests to request sm to start up an instance of any configured service on the machine to be used for testing against. The api is INSERT_HERE...
