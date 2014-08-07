@@ -58,7 +58,8 @@ this config can then be stored in a shared repo and a different team, in a diffe
 
 So lets say we now have our several services set up in confignow in services.json, lets simplify how this might look in overview:
 
-`{
+```
+{
     "TRAVEL_FRONTEND" : {
        ...
     },
@@ -68,11 +69,13 @@ So lets say we now have our several services set up in confignow in services.jso
     "PAYMENTS_MICROSERVICE" : {
        ...
     }
-}`
+}
+```
 
 So this sounds great, but suddenly the team working on the customer microservice has split the service into three giving us the below, oh no, now I have to start two more service which have to be communicated to me, everything i broken, nobody told me about the new services... but wait, not so fast sherlock :) 
 
-`{
+```
+{
     "TRAVEL_FRONTEND" : {
        ...
     },
@@ -88,17 +91,20 @@ So this sounds great, but suddenly the team working on the customer microservice
     "PAYMENTS_MICROSERVICE" : {
        ...
     }
-}`
+}
+```
 
 Enter profiles.json
 
 This is a way to lump services together for common usages. In the first example we may have added a profile entry such as "TRAVEL_ALL" (below) which meanse we would have started with `sm --start TRAVEL_ALL`:
 
-`{
+```
+{
     "ALL" : [ "*" ],
     "TRAVEL_ALL": ["TRAVEL_FRONTEND", "CUSTOMER_STORE_MICROSERVICE", "PAYMENTS_MICROSERVICE"],
     "CUSTOMER_DEV_PROFILE": ["CUSTOMER*"]
-}`
+}
+```
 
 so this means that the team that just added some more microservices just adds the new ones to the TRAVEL_ALL profile and nobody even needs to know that anything has changed, beautiful 
 
@@ -109,7 +115,8 @@ More advanced configurations:
 
 So your now using sm but your services.config is huge and full of duplicated configs. Theres an Ap... I mean config for that, templates.json. It's pretty simple, you just define a template, such as below. You can then remove all these duplicated configs in your services.json file and just add '"template" : "PLAY"' to your entry in services.json. sm takes the template first and then overlays the services.json config over the top of the template, so services.json takes precedence 
 
-`{
+```
+{
     "DROPWIZARD" : {
         "type": "dropwizard",
         "versionEnv": "${SERVICE-ID}_VERSION",
@@ -142,7 +149,8 @@ So your now using sm but your services.config is huge and full of duplicated con
             ]
         }
     }
-}`
+}
+```
 
 Great, so I want to fire up a service manually:
 
