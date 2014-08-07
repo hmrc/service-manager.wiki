@@ -1,4 +1,4 @@
-###Setting up
+## Setting up
 There are several configuration files:
 
 * config.json
@@ -7,13 +7,13 @@ There are several configuration files:
 * profiles.json
 * service-mappings.json
 
-As a new user you will mostly care about services.json and config.json
+As a new user you will mostly care about **services.json** and **config.json**
 
-config.json 
+### config.json 
 This is where you set your nexus repository details which sm uses to download and run binaries of services on your machine 
 
-services.json
-This is the meat of the operation, this file contains all of the services that are shared across your organisation. For example, let pretend we are working for a travel agency. This company has a TRAVEL_FRONTEND application, CUSTOMER_MICROSERVICE service and a PAYMENTS_MICROSERVICE. In this instance we would have a row for each microservice, the TRAVEL_FRONTEND may look like this:
+### services.json
+This is the meat of the operation, this file contains all of the services that are shared across your organisation. For example, let pretend we are working for a travel agency. This company has a TRAVEL_FRONTEND application, a CUSTOMER_MICROSERVICE and a PAYMENTS_MICROSERVICE. In this instance we would have a row for each microservice, the TRAVEL_FRONTEND may look like this:
 
 ```
 "TRAVEL_FRONTEND": {  
@@ -54,8 +54,15 @@ This is the meat of the operation, this file contains all of the services that a
 }
 ```
 
-this config can then be stored in a shared repo and a different team, in a different part of the world could be responsible for this and you may be working on the PAYMENTS_MICROSERVICE. Now you dont even have to care about how to start this dependency up or if that changes, all you need to do is `sm --start TRAVEL_FRONTEND` and it will check out the code from the repo for you and start it up from source, nice! Alternativly pass the `-f` (binary) flag and it will download the binary from nexus and fire it up from binary.
+This config can then be stored in a shared repo shared across world borders, a different team in a different part of the world could be responsible for CUSTOMER_MICROSERVICE and you may be working on the PAYMENTS_MICROSERVICE. A dev working on PAYMENTS_MICROSERVICE may not care about how to start this dependency up or and shouldn't have to waste their time understand other teams setup, in this instance all the user needs to do is 
 
+```
+sm --start TRAVEL_FRONTEND
+``` 
+
+Service manager will check out the code from the repo for you and start it up from source, nice! Alternatively pass the `-f` (binary) flag and it will download the binary from nexus and fire it up from binary.
+
+### Pain Free Evolution
 So lets say we now have our several services set up in confignow in services.json, lets simplify how this might look in overview:
 
 ```
@@ -72,7 +79,7 @@ So lets say we now have our several services set up in confignow in services.jso
 }
 ```
 
-So this sounds great, but suddenly the team working on the customer microservice has split the service into three giving us the below, oh no, now I have to start two more service which have to be communicated to me, everything i broken, nobody told me about the new services... but wait, not so fast sherlock :) 
+So this sounds great, but suddenly the team working on the customer micro-service has split the service into three giving us the below, oh no! now different teams need to be educated about a change which doesn't even really affect them! but wait... not so fast sherlock :) 
 
 ```
 {
@@ -94,7 +101,7 @@ So this sounds great, but suddenly the team working on the customer microservice
 }
 ```
 
-Enter profiles.json
+### Enter profiles.json
 
 This is a way to lump services together for common usages. In the first example we may have added a profile entry such as "TRAVEL_ALL" (below) which meanse we would have started with `sm --start TRAVEL_ALL`:
 
@@ -106,14 +113,15 @@ This is a way to lump services together for common usages. In the first example 
 }
 ```
 
-so this means that the team that just added some more microservices just adds the new ones to the TRAVEL_ALL profile and nobody even needs to know that anything has changed, beautiful 
+so this means that the team that just added some more microservices just adds the new ones to the TRAVEL_ALL profile and nobody even needs to know that anything has changed, sweeeet 
 
+### How to share config
 This brings us to service-manager-config
-sm by default looks in $WORKSPACE/service-manager-config for its config, it can be customised. The easiest way to share config is to create a repo containing your config and check it outinto that location. Then each user can eith use the most recent version by pulling the repo occasionally or alternativly they can use any version in the repos history. It allows for a clean decoupling between the app and configurations.
+sm by default looks in $WORKSPACE/service-manager-config for its config, though it can be customised. The easiest way to share config is to create a repo containing your config and check it out into that location. Then each user can either use the most recent version by pulling the repo occasionally or alternatively they can use any version in the repos history. It allows for a clean decoupling between the app and configurations.
 
-More advanced configurations:
+### More advanced configurations and templates.json
 
-So your now using sm but your services.config is huge and full of duplicated configs. Theres an Ap... I mean config for that, templates.json. It's pretty simple, you just define a template, such as below. You can then remove all these duplicated configs in your services.json file and just add '"template" : "PLAY"' to your entry in services.json. sm takes the template first and then overlays the services.json config over the top of the template, so services.json takes precedence 
+So your now using sm but your services.config is huge and full of duplicated configs. Theres an Ap... I mean config for that, templates.json. It's pretty simple, you just define a template, such as below. You can then remove all these duplicated configs in your services.json file and just add `"template" : "PLAY"` to your entry in services.json. Service Manager takes the template first and then overlays the services.json config over the top of the template, so services.json takes precedence 
 
 ```
 {
@@ -152,7 +160,11 @@ So your now using sm but your services.config is huge and full of duplicated con
 }
 ```
 
-Great, so I want to fire up a service manually:
+### Common commands
+
+
+
+**I want to fire up a service manually:**
 
 there is a contextual way to show how sm starts apps 
 sm --showcmdfor SERVICE/PROFILE(s) (-f)
