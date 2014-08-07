@@ -15,7 +15,7 @@ This is where you set your nexus repository details which sm uses to download an
 services.json
 This is the meat of the operation, this file contains all of the services that are shared across your organisation. For example, let pretend we are working for a travel agency. This company has a TRAVEL_FRONTEND application, CUSTOMER_MICROSERVICE service and a PAYMENTS_MICROSERVICE. In this instance we would have a row for each microservice, the TRAVEL_FRONTEND may look like this:
 
-`  
+```
 "TRAVEL_FRONTEND": {  
     "name": "Frontend for allowing customers to testapps to peruse and purchase holidays over the internet",
     "type": "play",
@@ -52,7 +52,7 @@ This is the meat of the operation, this file contains all of the services that a
         ]
     }
 }
-`
+```
 
 this config can then be stored in a shared repo and a different team, in a different part of the world could be responsible for this and you may be working on the PAYMENTS_MICROSERVICE. Now you dont even have to care about how to start this dependency up or if that changes, all you need to do is `sm --start TRAVEL_FRONTEND` and it will check out the code from the repo for you and start it up from source, nice! Alternativly pass the `-f` (binary) flag and it will download the binary from nexus and fire it up from binary.
 
