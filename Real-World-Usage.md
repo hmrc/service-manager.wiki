@@ -163,11 +163,10 @@ So your now using sm but your services.config is huge and full of duplicated con
 ### Common commands
 
 **Find out all the commands available**
-sm -h
+```sm -h```
 
 **See status of running applications**
-sm -s
-
+```sm -s```
 for example will print out something like
 ```
 Running:
