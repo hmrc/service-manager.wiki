@@ -16,7 +16,6 @@ services.json
 This is the meat of the operation, this file contains all of the services that are shared across your organisation. For example, let pretend we are working for a travel agency. This company has a TRAVEL_FRONTEND application, CUSTOMER_MICROSERVICE service and a PAYMENTS_MICROSERVICE. In this instance we would have a row for each microservice, the TRAVEL_FRONTEND may look like this:
 
 `"TRAVEL_FRONTEND": {
-
         "name": "Frontend for allowing customers to testapps to peruse and purchase holidays over the internet",
         "type": "play",
         "location": "/travel-frontend",
