@@ -184,9 +184,14 @@ Running:
 
 **I want to fire up a service manually:**
 You can contextually show how sm would start an app by doing: 
-`sm --showcmdfor [SERVICE_NAME OR PROFILE_NAME](s) (other params)`
+```
+sm --showcmdfor [SERVICE_NAME OR PROFILE_NAME](s) (other params)
+```
 i.e.
-`sm --showcmdfor TRAVEL_ALL -f` would print out the start command for each service in the profile when starting from binary
+```
+sm --showcmdfor TRAVEL_ALL -f
+``` 
+would print out the start command for each service in the profile when starting from binary
 
 ### There is more???
 
