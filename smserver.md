@@ -22,6 +22,7 @@ and it will run a service that can fire up services on demand
 [
     {"serviceName": "TEST_ONE", "runFrom": "SNAPSHOT"},
     {"serviceName": "DROPWIZARD_NEXUS_END_TO_END_TEST", "runFrom": "SNAPSHOT"},
-    {"serviceName": "PLAY_NEXUS_END_TO_END_TEST", "runFrom": "SNAPSHOT"}
+    {"serviceName": "PLAY_NEXUS_END_TO_END_TEST", "runFrom": "SNAPSHOT"},
+    {"serviceName": "PLAY_NEXUS_END_TO_END_TEST", "runFrom": "SNAPSHOT", "appendArgs" = [ "-Dfoo=bar" ]}
 ]
 ```
