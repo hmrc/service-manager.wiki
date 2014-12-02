@@ -193,6 +193,11 @@ sm --showcmdfor TRAVEL_ALL -f
 ``` 
 would print out the start command for each service in the profile when starting from binary
 
+```
+s, --start TRAVEL_ALL -f --appendArgs '{"TRAVEL_MS":["-DFoo=Bar","-Dmongo.port=localhost:4563"]}'
+```
+Will start all services in the travel profile but will start the travel micro service with custom args
+
 ### There is more???
 
 Yes, sm also has a built in capability to help run integration tests. simply run smserver from the command line and it will open up a rest api on your machine...
