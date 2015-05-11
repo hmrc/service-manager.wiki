@@ -1,3 +1,5 @@
+STOP: Before doing anything, run the tests './jenkins.sh'... (mongo needs to be running for tests) If they pass then:
+
 first make sure you have virtualenv installed
 `pip install virtualenv`
 
