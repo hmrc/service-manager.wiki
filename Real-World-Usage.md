@@ -10,7 +10,7 @@ There are several configuration files:
 As a new user you will mostly care about **services.json** and **config.json**
 
 ### config.json 
-This is where you set your nexus repository details which sm uses to download and run binaries of services on your machine 
+This is where you set your Nexus and Bintray repository details which sm uses to download and run binaries of services on your machine 
 
 ### services.json
 This is the meat of the operation, this file contains all of the services that are shared across your organisation. For example, let pretend we are working for a travel agency. This company has a TRAVEL_FRONTEND application, a CUSTOMER_MICROSERVICE and a PAYMENTS_MICROSERVICE. In this instance we would have a row for each microservice, the TRAVEL_FRONTEND may look like this:
@@ -60,7 +60,11 @@ This config can then be stored in a shared repo shared across world borders, a d
 sm --start TRAVEL_FRONTEND
 ``` 
 
-Service manager will check out the code from the repo for you and start it up from source, nice! Alternatively pass the `-f` (binary) flag and it will download the binary from nexus and fire it up from binary.
+Service manager will check out the code from the repo for you and start it up from source, nice! Alternatively pass the `-f` (binary) flag and it will download the binary from Nexus and fire it up from binary.
+
+#### Bintray setup
+
+If your artifact resides on Bintray, rather than Nexus, remove `binary.nexus` element.
 
 ### Pain Free Evolution
 So lets say we now have our several services set up in confignow in services.json, lets simplify how this might look in overview:
