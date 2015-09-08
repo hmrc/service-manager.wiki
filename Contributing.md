@@ -14,7 +14,7 @@ If they pass then...
 
   *Note:* to test your install locally run `python setup.py install`
 
-4. Increment the build number in setup.py
+4. Increment the build number in `setup.py`
 
 5. From the root folder again  
 `python setup.py sdist bdist_wininst upload`
