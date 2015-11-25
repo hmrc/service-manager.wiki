@@ -4,7 +4,7 @@ Before doing anything, run the tests: `./jenkins.sh` (mongo needs to be running 
 
 If they pass then...
 
-1. First make sure you have virtualenv installed:  
+1. First make sure you have virtualenv installed (might require superuser):  
 `pip install virtualenv`
 
 2. Make sure you're in the root directory of service-manager
