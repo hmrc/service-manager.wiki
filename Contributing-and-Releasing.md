@@ -1,4 +1,5 @@
-**STOP!**
+Read this document about releasing and ensure you have your .pypirc file setup with your pypi username and password. There is one index server: pypi and the repository is https://pypi.python.org/pypi
+
 
 Before doing anything, run the tests: `./jenkins.sh` (mongo needs to be running for tests)
 
