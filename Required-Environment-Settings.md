@@ -1,5 +1,7 @@
 ### Nexus Credentials
 
+Nexus Credentials are your HMRC Tools credentials (i.e. credentials for Jenkins, Enterprise Github etc)
+
 Nexus credentials can come from one of multiple sources:
 
 1) Environment variables
