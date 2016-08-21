@@ -41,7 +41,7 @@ jenkins_key="<jenkins-api-token>"
 
 You can get your Jenkins API Token by:
 
-https://<jenkins-instance>/user/<username>/configure
+```https://<jenkins-instance>/user/<username>/configure```
 
 1. Visit [Your Jenkins Instance](http://your.jenkins.installation/)
 2. Click your username top right to visit your profile
