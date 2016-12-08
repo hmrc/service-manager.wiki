@@ -6,8 +6,8 @@ Nexus credentials can come from one of multiple sources:
 
 1) Environment variables
 ```
-export NEXUS_PASS=<nexus-password>
-export NEXUS_USER=<nexus-username>
+export NEXUS_PASS=your-nexus-password
+export NEXUS_USER=your-nexus-username
 ```
 the NEXUS_PASS and NEXUS_USER environment variable names can be customised to your needs in config.json e.g.
 ```
@@ -18,8 +18,8 @@ the NEXUS_PASS and NEXUS_USER environment variable names can be customised to yo
 ```
 2) Credentials file
 ```
-user=<nexus-username>
-password=<nexus-password>
+user=your-nexus-username
+password=your-nexus-password
 ```
 This information should live in ~/.sbt/.credentials, but the location can also be customised in config.json e.g.
 ```
