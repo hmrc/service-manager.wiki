@@ -1,15 +1,29 @@
+#### Python
+Make sure you are running python version greater than 2.7.13
 #### Pip
 Install [pip](https://pypi.python.org/pypi/pip)
 
+#### virtualenv
+
+To avoid conflicts with other python packages use a virtualenv
+
+```
+pip install virtualenv
+```
+
+
 #### Install Service Manager
 ```
-sudo pip install servicemanager
+cd ~
+virtualenv servicemanager
+source servicemanager/bin/activate
+pip install servicemanager
 ```
 Or if you want to upgrade to the newest
 ```
-sudo pip install servicemanager --upgrade
+pip install servicemanager --upgrade
 ```
-note: you may need to use sudo to install
+note: you may need to source the virtualenv in each new terminal session before using servicemanager
 
 #### Tab-completion
 
@@ -18,4 +32,3 @@ In order to enable this, put the following in `.bashrc` or `.profile` in your ho
 
 ```bash
 eval "$(register-python-argcomplete sm)"
-```
