@@ -21,7 +21,7 @@ This is just to make your life easier, so that when it comes time to upload you 
 ### Publish a new version
 1. Change to service-manager directory
 
-2. Increment the build number in `setup.py`, commit and push the change to master
+2. Export an environment variable called RELEASE_VERSION with the version number you would like to publish
 
 3. Ensure virtualenv is installed (might require superuser):  
 `pip install virtualenv`
