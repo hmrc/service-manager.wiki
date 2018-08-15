@@ -159,7 +159,11 @@ So your now using sm but your services.config is huge and full of duplicated con
                 "update",
                 "start"
             ]
-        }
+        },
+        "binary": {
+            "ext": "tgz",
+            "repo": "artifactory"
+        } 
     }
 }
 ```
