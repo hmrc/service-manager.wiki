@@ -1,5 +1,5 @@
 #### Python
-Make sure you are running python version greater than 2.7.13
+Make sure you are running Python version (v) 2.7.13 < v < 3
 #### Pip
 Install [pip](https://pypi.python.org/pypi/pip)
 
