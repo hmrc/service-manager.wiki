@@ -23,7 +23,11 @@ Or if you want to upgrade to the newest
 ```
 pip install servicemanager --upgrade
 ```
-note: you may need to source the virtualenv in each new terminal session before using servicemanager
+note: you may need to source the virtualenv in each new terminal session before using servicemanager. For example you can add this to your shell profile (e.g. .zprofile or .bash_profile)
+
+```
+source ~/servicemanager/bin/activate
+```
 
 #### Tab-completion
 
