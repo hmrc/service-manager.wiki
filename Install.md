@@ -1,7 +1,7 @@
 #### Python
 Make sure you are running Python version (v) 2.7.13 < v < 3
 #### Pip
-Install [pip](https://pypi.python.org/pypi/pip)
+Install [pip](https://pypi.python.org/pypi/pip) and then (if you have both Python2 and Python3 installed) be sure to use the correct pip commands below by setting an alias for pip2 to pip
 
 #### virtualenv
 
@@ -11,11 +11,10 @@ To avoid conflicts with other python packages use a virtualenv
 pip install virtualenv
 ```
 
-
 #### Install Service Manager
 ```
 cd ~
-virtualenv servicemanager
+virtualenv -p `which python2` servicemanager
 source servicemanager/bin/activate
 pip install servicemanager
 ```
