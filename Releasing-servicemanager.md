@@ -29,10 +29,12 @@ This is just to make your life easier, so that when it comes time to upload you 
 4. The following will, in order, delete existing virtual env, create a new virtual env and start it:  
 `rm -rf venv && virtualenv venv && source venv/bin/activate;`
 
-5. From the service-manager directory again  
-`python setup.py sdist bdist_wininst upload`
+**Note:** The service-manager build and release process is not yet compatible with Python 3, until it is the above command _must_ be run inside a Python 2.x environment. You might need to tailor the `virtualenv` command in order to ensure this (or use pyenv to set the local Python environment to a 2.x version first). If you try and build in a Python 3.x environment you will get this error: `LookupError: unknown encoding: mbcs`
 
-Note: Depending on your O/S you may receive the following error during upload of the built artefact. We think this can be ignored:
+5. From the service-manager directory again  
+`python setup.py sdist bdist_wininst upload` 
+
+**Note:** Depending on your O/S you may receive the following error during upload of the built artefact. We think this can be ignored:
 
     Submitting dist/servicemanager-<version>.linux-x86_64.exe to https://upload.pypi.org/legacy/
     Upload failed (400): Invalid value for filetype. Error: Use a known file type.
