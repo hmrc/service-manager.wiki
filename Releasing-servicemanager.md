@@ -32,7 +32,15 @@ This is just to make your life easier, so that when it comes time to upload you 
 5. From the service-manager directory again  
 `python setup.py sdist bdist_wininst upload`
 
-6. Exit the virtual env:  
+Note: Depending on your O/S you may receive the following error during upload of the built artefact. We think this can be ignored:
+
+    Submitting dist/servicemanager-<version>.linux-x86_64.exe to https://upload.pypi.org/legacy/
+    Upload failed (400): Invalid value for filetype. Error: Use a known file type.
+    error: Upload failed (400): Invalid value for filetype. Error: Use a known file type.
+
+6. Check the [service-manager PyPi repository|https://pypi.org/project/servicemanager/] to ensure that the new version has been uploaded successfully.
+
+7. Exit the virtual env:  
 `deactivate`
 
 Bam! Your done
