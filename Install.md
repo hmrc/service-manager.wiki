@@ -1,5 +1,7 @@
 #### Python
-Make sure you are running Python version (v) 2.7.13 < v < 3
+Make sure you are running Python version (v) 2.7.13 < v < 3.
+For installing versions of Python, we recommend using [pyenv](https://github.com/pyenv/pyenv).
+
 #### Pip
 Install [pip](https://pypi.python.org/pypi/pip) and then (if you have both Python2 and Python3 installed) be sure to use the correct pip commands below by setting an alias for pip2 to pip
 
