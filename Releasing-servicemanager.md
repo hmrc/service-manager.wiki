@@ -26,9 +26,9 @@ The servicemanager artefact is released to the public pypi repository. When test
 
 `pip` can be pointed at different repositories to allow testing pre-release artefacts. 
 
-This can be done from either `artefactory` or `test.pypi` (which is a completely separate pypi server just for testing).
+This can be done from either artefactory or [test.pypi](https://test.pypi.org/project/servicemanager/) (which is a completely separate pypi server just for testing).
 
-From Artefactory:
+**From Artefactory:**
 
 In build Jenkins, run the `service-manager` job, with the option checked to release to artefactory. 
 
@@ -41,7 +41,7 @@ url=https://pypi.org/simple/
 ```
 > The second index is required as pip needs to resolve all of the dependencies of `servicemanager`, which will not be found if only looking in artefactory.
 
-From test.pypi:
+**From test.pypi:**
 
 First release to artefactory as above. Then in _labs_ build Jenkins, you can run the `service-manager-pypi-release` job to release the new artifact to [test.pypi](https://test.pypi.org/project/servicemanager/)
 
