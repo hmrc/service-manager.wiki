@@ -12,7 +12,7 @@ Changes should be made on a branch and a Pull Request raised.
    1. (Optional) For non-trivial changes, you may wish to release and test the new artefact more widely internally before merging. See the section below
 1. In build Jenkins, run the `service-manager` job, with the option checked to release to artefactory
 1. Review and test the new artefact internally. See the section below
-1. Once happy, run the `service-manager-pypi-release` on the build server to push it to [pypi](https://pypi.org/project/servicemanager/).
+1. Once happy, run the `service-manager-pypi-release` job on the build server to push it to [pypi](https://pypi.org/project/servicemanager/).
 
 Done. Anyone using servicemanager should now be able to upgrade their local install with:
 
