@@ -1,8 +1,3 @@
-# Some system/shell checks to help diagnose new servicemanager installation.
-#
-# source <(curl -s localhost:8000/sm-checks.sh)
-#
-
 echo "Send PlatOps this information, please!"
 
 echo "\nWORKSPACE:"
