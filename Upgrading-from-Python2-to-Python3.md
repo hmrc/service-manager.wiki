@@ -4,10 +4,9 @@ Remove any current servicemanager code from your shell profile. You may have the
 
 Install and use Python3.6+: Use pyenv.
 
-Install pipx
+#### Install pipx
+    python -m pip install --user pipx
 
-Install servicemanager
+#### Install servicemanager
 
-Upgrading:
-
-    pipx upgrade servicemanager
+    pipx install servicemanager
