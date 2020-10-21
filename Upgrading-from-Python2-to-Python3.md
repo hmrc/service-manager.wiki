@@ -24,7 +24,7 @@ service-manager-config has some additional options to allow running Python proce
 
 #### Troubleshooting
 
-There is a small script in [Troubleshooting-Installations](#) that may assist in diagnosing issues with your Python setup, and servicemanager installation.
+There is a small script in [Troubleshooting-Installations](https://github.com/hmrc/service-manager/wiki/Troubleshooting-Installations) that may assist in diagnosing issues with your Python setup, and servicemanager installation.
 
 **Note: Sourcing content from the Internet into your shell is convenient, but not always safe. Verify the contents of the script before running the command below:**
 
