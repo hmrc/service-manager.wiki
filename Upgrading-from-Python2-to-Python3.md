@@ -1,6 +1,6 @@
 _This is still a work-in-progress, its currently being written._
 
-Remove any current servicemanager code from your shell profile. You may have the line below:
+Remove any references to servicemanager from your shell profile. You may have the line below:
 
     source ~/servicemanager/bin/activate
 
