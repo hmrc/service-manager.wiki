@@ -19,7 +19,7 @@ Or if you want to upgrade to the latest:
 
     pipx upgrade servicemanager
 
-#### Update service-manager-config
+#### Update your service-manager-config
 service-manager-config has some additional options to allow running Python processes.
 
 
