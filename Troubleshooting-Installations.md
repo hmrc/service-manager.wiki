@@ -1,6 +1,6 @@
 # Some system/shell checks to help diagnose new servicemanager installation.
 #
-# source <(curl -s localhost:8000/sm-checks.sh)
+# source <(curl -s https://raw.githubusercontent.com/wiki/hmrc/service-manager/Troubleshooting-Installations.md)
 #
 
 echo "\nWORKSPACE:"
