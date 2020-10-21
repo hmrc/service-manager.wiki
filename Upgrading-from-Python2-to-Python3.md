@@ -4,11 +4,12 @@ Remove any current servicemanager code from your shell profile. You may have the
 
     source ~/servicemanager/bin/activate
 
-### Install and use Python3
-We recommend using [pyenv](https://github.com/pyenv/pyenv) to do this, as it allows easy configuration of multiple versions of Python.
+### Install and use Python 3
+For installing versions of Python, we recommend using [pyenv](https://github.com/pyenv/pyenv).
 
-#### Install pipx
-... something about how this step ties in the python3 version.
+#### Install [pipx](https://pipxproject.github.io/pipx/)
+
+Make sure `python` resolves to Python3:
 
     python -m pip install --user pipx
 
@@ -17,3 +18,4 @@ We recommend using [pyenv](https://github.com/pyenv/pyenv) to do this, as it all
     pipx install servicemanager
 
 ### Update service-manager-config
+service-manager-config has some additional options to allow running Python processes.
