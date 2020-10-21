@@ -4,7 +4,7 @@ Remove any references to servicemanager from your shell profile. You may have th
 
     source ~/servicemanager/bin/activate
 
-### Install and use Python 3
+#### Install and use Python 3
 For installing versions of Python, we recommend using [pyenv](https://github.com/pyenv/pyenv).
 
 #### Install [pipx](https://pipxproject.github.io/pipx/)
