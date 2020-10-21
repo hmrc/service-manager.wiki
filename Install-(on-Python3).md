@@ -2,6 +2,7 @@ _This is still a work-in-progress, its currently being written._
 
 #### Install and use Python 3
 For installing versions of Python, we recommend using [pyenv](https://github.com/pyenv/pyenv).
+
 We currently recommend using Python 3.8
 
 #### Install [pipx](https://pipxproject.github.io/pipx/)
