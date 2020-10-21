@@ -20,3 +20,10 @@ Make sure `python` resolves to Python3 before running this step:
 
 #### Update service-manager-config
 service-manager-config has some additional options to allow running Python processes.
+
+
+#### Troubleshooting
+
+There is a small script in [Troubleshooting-Installations](#) that may assist in diagnosing issues with your Python setup, and servicemanager installation.
+
+    source <(curl -s https://raw.githubusercontent.com/wiki/hmrc/service-manager/Troubleshooting-Installations.md
