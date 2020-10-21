@@ -13,6 +13,10 @@ Make sure `python` resolves to Python3 before running this step:
 
     pipx install servicemanager
 
+Or if you want to upgrade to the latest:
+
+    pipx upgrade servicemanager
+
 #### Update service-manager-config
 service-manager-config has some additional options to allow running Python processes.
 
