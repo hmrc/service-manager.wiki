@@ -10,7 +10,7 @@ For installing versions of Python, we recommend using [pyenv](https://github.com
 
 #### Install [pipx](https://pipxproject.github.io/pipx/)
 
-Make sure `python` resolves to Python3:
+Make sure `python` resolves to Python3 before running this step:
 
     python -m pip install --user pipx
 
@@ -18,5 +18,5 @@ Make sure `python` resolves to Python3:
 
     pipx install servicemanager
 
-### Update service-manager-config
+#### Update service-manager-config
 service-manager-config has some additional options to allow running Python processes.
