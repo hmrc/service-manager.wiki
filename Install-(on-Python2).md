@@ -1,3 +1,5 @@
+# This is outdated. Please use the Python3 installation instructions.
+
 #### Python
 Make sure you are running Python version (v) 2.7.13 < v < 3.
 
