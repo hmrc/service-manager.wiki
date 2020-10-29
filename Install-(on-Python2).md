@@ -1,5 +1,7 @@
 # This is outdated. Please use the Python3 installation instructions.
 
+## 1.8.3 is the last version of servicemanager that will run on Python2.
+
 #### Python
 Make sure you are running Python version (v) 2.7.13 < v < 3.
 
