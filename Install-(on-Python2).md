@@ -21,11 +21,7 @@ pip install virtualenv
 cd ~
 virtualenv -p `which python2` servicemanager
 source servicemanager/bin/activate
-pip install servicemanager
-```
-Or if you want to upgrade to the newest
-```
-pip install servicemanager --upgrade
+pip install servicemanager==1.8.3
 ```
 note: you may need to source the virtualenv in each new terminal session before using servicemanager. For example you can add this to your shell profile (e.g. .zprofile or .bash_profile)
 
