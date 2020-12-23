@@ -36,15 +36,5 @@ Please ensure these enviroment variables have been exported.
 WORKSPACE=<root-path>/development-folder/
 JAVA_HOME=location_of_your_java (can be found by typing which java)
 jenkins_user="<nexus-username>"
-jenkins_key="<jenkins-api-token>"
 ```
 
-You can get your Jenkins API Token by:
-
-```https://<jenkins-instance>/user/<username>/configure```
-
-1. Visit [Your Jenkins Instance](http://your.jenkins.installation/)
-2. Click your username top right to visit your profile
-3. Select configure on the left
-4. Press 'Show API Token...'
-5. Copy and paste that token into the `jenkins_key` export.
