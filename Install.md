@@ -40,6 +40,12 @@ In order to enable this, put the following in `.bashrc` or `.profile` in your ho
 
     eval "$(register-python-argcomplete sm)"
 
+#### Java
+
+Many of the services defined in `service-manager-config` require a JRE to run.  If you wish to run from source, you will require a full JDK.
+
+You must ensure that your `JAVA_HOME` and `PATH` environment variables are set appropriately for an OpenJDK Java8 installation.
+
 #### Troubleshooting
 
 There is a small script in [Troubleshooting-Installations](https://github.com/hmrc/service-manager/wiki/Troubleshooting-Installations) that may assist in diagnosing issues with your Python setup, and servicemanager installation.
