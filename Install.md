@@ -27,8 +27,11 @@ Adjust the above command as necessary according to your shell, and your desired 
 
 Note that the workspace directory must exist (`mkdir -p $WORKSPACE`).
 
-#### Update your service-manager-config
-service-manager-config has some additional options to allow running Python3 processes.
+#### Checkout / Update your service-manager-config
+
+You must checkout the `service-manager-config` under your `$WORKSPACE`.
+
+Going forwards, you should look to keep this repository up-to-date.
 
 #### Tab-completion
 
