@@ -29,7 +29,7 @@ Note that the workspace directory must exist (`mkdir -p $WORKSPACE`).
 
 #### Checkout / Update your service-manager-config
 
-You must checkout the `service-manager-config` under your `$WORKSPACE`.
+You must checkout the `service-manager-config` repository under your `$WORKSPACE`.
 
 Going forwards, you should look to keep this repository up-to-date.
 
