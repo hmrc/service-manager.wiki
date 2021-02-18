@@ -17,6 +17,16 @@ Or if you want to upgrade to the latest:
 
     pipx upgrade servicemanager
 
+#### Configure your workspace
+
+You must define a `WORKSPACE` environment variable that points to a root directory under which you will checkout service repositories:
+
+    export WORKSPACE="$HOME/my-development-folder"
+    
+Adjust the above command as necessary according to your shell, and your desired location.
+
+Note that the workspace directory must exist (`mkdir -p $WORKSPACE`).
+
 #### Update your service-manager-config
 service-manager-config has some additional options to allow running Python3 processes.
 
